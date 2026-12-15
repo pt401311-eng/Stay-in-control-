@@ -47,6 +47,4 @@ jobs:
           name: STAY-IN-CONTROL-APK
           path: STAY-IN-CONTROL-2.3-debug.apk
           retention-days: 30
-
-          
           
