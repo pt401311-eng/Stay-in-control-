@@ -1,0 +1,15 @@
+STAY IN CONTROL 2.3 — QUICK STEPS
+
+1. Extract this ZIP.
+2. Upload every file and folder inside it to the ROOT of your GitHub repository.
+3. Make sure the hidden .github/workflows/build-apk.yml file is uploaded.
+4. Commit the upload.
+5. Open GitHub → Actions → Build STAY IN CONTROL APK.
+6. Wait for the green successful result.
+7. Open the run → Artifacts → STAY-IN-CONTROL-APK.
+8. Download and extract the artifact.
+9. Install STAY-IN-CONTROL-2.3-debug.apk on Android.
+
+Do not try to install this project ZIP. Only the APK inside the Actions artifact is installable.
+
+To transfer website data: website Settings → Backup → copy JSON. In the installed APK, Settings → Backup → paste JSON → Restore.
